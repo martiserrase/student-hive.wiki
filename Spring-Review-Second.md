@@ -6,7 +6,7 @@
 |---|---|---|
 | Page to download the contract  | Page implemented  | ✅ |
 | PDF document integration  | Initial coding done but isn't working, needs further development  | ❌ |
-| Models of the maintenance requests and news  | Model of the maintenance done, not for news  | ✅❌ |
+| Models of the maintenance requests and news  | Model of the maintenance done, not for news  | ❌ - ✅ |
 | Models of the users and events | Data models for the users and the events generated | ✅ |
 | Request maintenance page |  Request of maintenance implemented | ✅ |
 | Manage maintenance requests page for the manager |  Manager site to control the maintenance developed | ✅ |
