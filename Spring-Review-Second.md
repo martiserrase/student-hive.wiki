@@ -28,4 +28,6 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-| EXAMPLEEE: Event manager from xx suggested that ... | BLABLABLAAAA |  
+| Add contact information | Be able to add phone contact if manager need more details |  
+| Visualise the contract | Not only download but also visualise it online |  
+
