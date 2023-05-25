@@ -27,4 +27,6 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-| EXAMPLEEE: Event manager from xx suggested that ... | BLABLABLAAAA |  
+| Event image | Be able to add a personalised image when creating an event |  
+| Help option | Explain more how the data of the forms must be introduced and a help option |  
+
