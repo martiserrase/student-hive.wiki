@@ -1,4 +1,4 @@
-# Home of the Student HIVE wiki
+# Student HIVE Home
 
 We have worked following the SCRUM technique doing the first two sprints.
 
